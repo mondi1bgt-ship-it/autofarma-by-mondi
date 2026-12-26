@@ -18,6 +18,6 @@ jobs:
             cp pl_pl.json en_us.json src/main/resources/assets/autofarma/lang/
           fi
           gradle build
-          unzip -l build/libs/*.jar | grep -q '\.class' || { echo "BLAD: jar bez kodu"; exit 1; }
+              for j in build/libs/*.jar; do unzip -l "$j"; done | grep '\.class'
       - uses: actions/upload-artifact@v4
         with: { name: autofarma, path: '**/build/libs/*.jar' }
