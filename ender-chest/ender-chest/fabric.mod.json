@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "autofarma_ec",
+  "version": "${version}",
+  "name": "Autofarma - ender chest",
+  "environment": "client",
+  "entrypoints": { "client": ["autofarma.ec.EnderChestMod"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.9", "fabric-api": "*" }
+}
